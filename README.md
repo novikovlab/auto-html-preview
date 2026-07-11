@@ -10,6 +10,7 @@ No more manually opening HTML files or switching browser tabs.
 
 - 🚀 Automatically opens the active HTML file in your browser.
 - 🔄 Automatically switches pages when you open another HTML file.
+- 🔥 Live Reload — automatically refreshes the browser when you save HTML, CSS or JavaScript files.
 - 🌐 Supports any browser (Chrome, Firefox, Edge, Brave, Opera, portable browsers, etc.).
 - ⚡ Lightweight and fast.
 - 📦 No external web server required.
