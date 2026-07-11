@@ -1,0 +1,66 @@
+{
+    "name": "auto-html-preview",
+    "displayName": "Auto HTML Preview",
+    "description": "Automatically opens and switches the active HTML page in your browser.",
+    "version": "1.1.0",
+    "publisher": "novikovlab",
+    "license": "MIT",
+    "icon": "images/icon.png",
+
+    "engines": {
+        "vscode": "^1.125.0"
+    },
+
+    "main": "./out/extension.js",
+
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+
+    "contributes": {
+        "commands": [
+            {
+                "command": "auto-html-preview.start",
+                "title": "Open HTML Preview"
+            },
+            {
+                "command": "auto-html-preview.selectBrowser",
+                "title": "Select Browser"
+            }
+        ],
+
+        "keybindings": [
+            {
+                "command": "auto-html-preview.start",
+                "key": "F12",
+                "when": "editorTextFocus"
+            }
+        ],
+
+        "configuration": {
+            "title": "Auto HTML Preview",
+            "properties": {
+                "auto-html-preview.browserPath": {
+                    "type": "string",
+                    "default": "",
+                    "description": "Path to browser executable. Leave empty to use the default browser."
+                }
+            }
+        }
+    },
+
+    "scripts": {
+        "compile": "tsc -p .",
+        "watch": "tsc --watch -p ."
+    },
+
+    "devDependencies": {
+        "@types/node": "^24.0.0",
+        "@types/vscode": "^1.125.0",
+        "typescript": "^5.9.2"
+    },
+
+    "dependencies": {
+        "live-server": "^1.2.2"
+    }
+}
