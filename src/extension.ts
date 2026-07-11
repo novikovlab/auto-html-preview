@@ -123,7 +123,10 @@ export function activate(context: vscode.ExtensionContext): void {
 
     );
 
+<<<<<<< HEAD
     // Переключение между HTML-файлами
+=======
+>>>>>>> 33b1555e4bcf78b700feb898873eec0eef0774d1
     context.subscriptions.push(
 
         vscode.window.onDidChangeActiveTextEditor(
@@ -132,6 +135,7 @@ export function activate(context: vscode.ExtensionContext): void {
 
     );
 
+<<<<<<< HEAD
     // Автообновление браузера после сохранения
     context.subscriptions.push(
 
@@ -154,6 +158,8 @@ export function activate(context: vscode.ExtensionContext): void {
 
     );
 
+=======
+>>>>>>> 33b1555e4bcf78b700feb898873eec0eef0774d1
     // Если HTML уже открыт при запуске расширения
     openCurrentHtml();
 

@@ -8,9 +8,12 @@ export class PreviewServer {
     private siteRoot = "";
     private currentPage = "index.html";
 
+<<<<<<< HEAD
     // Версия для автообновления
     private version = 0;
 
+=======
+>>>>>>> 33b1555e4bcf78b700feb898873eec0eef0774d1
     public start(siteRoot: string): void {
 
         this.siteRoot = siteRoot;
@@ -23,7 +26,10 @@ export class PreviewServer {
 
             let url = decodeURIComponent(req.url || "/");
 
+<<<<<<< HEAD
             // Какая страница сейчас открыта
+=======
+>>>>>>> 33b1555e4bcf78b700feb898873eec0eef0774d1
             if (url === "/ping") {
 
                 res.writeHead(200, {
@@ -35,6 +41,7 @@ export class PreviewServer {
 
             }
 
+<<<<<<< HEAD
             // Версия страницы
             if (url === "/version") {
 
@@ -47,6 +54,8 @@ export class PreviewServer {
 
             }
 
+=======
+>>>>>>> 33b1555e4bcf78b700feb898873eec0eef0774d1
             if (url === "/") {
                 url = "/" + this.currentPage;
             }
@@ -92,16 +101,22 @@ export class PreviewServer {
 
                     const script = `
 <script>
+<<<<<<< HEAD
 
 let version = "";
 
 setInterval(async () => {
 
     // Переключение между HTML
+=======
+setInterval(async () => {
+
+>>>>>>> 33b1555e4bcf78b700feb898873eec0eef0774d1
     const page = await fetch("/ping").then(r => r.text());
 
     if (page !== location.pathname.substring(1)) {
         location.href = "/" + page;
+<<<<<<< HEAD
         return;
     }
 
@@ -116,6 +131,11 @@ setInterval(async () => {
 
 }, 500);
 
+=======
+    }
+
+}, 300);
+>>>>>>> 33b1555e4bcf78b700feb898873eec0eef0774d1
 </script>
 `;
 
@@ -146,9 +166,12 @@ setInterval(async () => {
         this.currentPage = page;
     }
 
+<<<<<<< HEAD
     // Сообщаем браузеру, что файлы изменились
     public reload(): void {
         this.version++;
     }
 
+=======
+>>>>>>> 33b1555e4bcf78b700feb898873eec0eef0774d1
 }

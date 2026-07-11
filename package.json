@@ -2,7 +2,11 @@
     "name": "auto-html-preview",
     "displayName": "Auto HTML Preview",
     "description": "Automatically opens and switches the active HTML page in your browser.",
+<<<<<<< HEAD
     "version": "1.1.0",
+=======
+    "version": "1.0.0",
+>>>>>>> 33b1555e4bcf78b700feb898873eec0eef0774d1
     "publisher": "novikovlab",
     "license": "MIT",
     "icon": "images/icon.png",
